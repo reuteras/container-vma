@@ -5,6 +5,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
+# curl (and ca-certificates) only fetch the Proxmox key and are purged again;
+# the vma tool needs no TLS.
 # hadolint ignore=DL3008
 RUN apt-get update && \
     apt-get upgrade -yq && \
@@ -18,6 +20,7 @@ RUN apt-get update && \
     apt-get update && \
     apt-get -y install --no-install-recommends \
         pve-qemu-kvm && \
+    apt-get purge -y --auto-remove curl ca-certificates && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/* /usr/share/doc && \
     rm -rf /usr/local/share/man /var/cache/debconf/*-old
