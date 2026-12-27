@@ -1,5 +1,7 @@
 # container-vma
 
+<img src="assets/logo.png" alt="container-vma icon" width="96">
+
 Tool to extract disk from [Proxmox][pro] [VMA][vma] backup files. Inspired by [https://github.com/akaihola/docker-vma](https://github.com/akaihola/docker-vma).
 
 ## Download and build
