@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>container-vma</title>
+  <rect width="512" height="512" fill="#4a2c6e"/>
+  <ellipse cx="256" cy="104" rx="104" ry="38" fill="#ffffff"/>
+  <path d="M152 128 C176 160 336 160 360 128 V212 C336 254 176 254 152 212 Z" fill="#ffffff"/>
+  <rect x="72" y="276" width="368" height="156" rx="12" fill="#cdb2f0"/>
+  <rect x="116" y="308" width="20" height="92" rx="6" fill="#4a2c6e"/>
+  <rect x="176" y="308" width="20" height="92" rx="6" fill="#4a2c6e"/>
+  <rect x="236" y="308" width="20" height="92" rx="6" fill="#4a2c6e"/>
+  <rect x="296" y="308" width="20" height="92" rx="6" fill="#4a2c6e"/>
+  <rect x="356" y="308" width="20" height="92" rx="6" fill="#4a2c6e"/>
+</svg>
